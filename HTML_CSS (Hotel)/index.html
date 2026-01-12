@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=MonteCarlo&display=swap" rel="stylesheet">
+    <style>
+        @media screen and (max-width:999px)
+        {
+            nav
+            {
+                width: 100%;
+                height: auto;
+                margin: auto;
+            }
+            .outer
+            {
+                width: 100%;
+                height: auto;
+                margin: auto;
+            }  
+            .inner
+            {
+                width: 100%;
+                height: auto;
+                margin: auto;
+            } 
+            .footer
+            {
+                width: 100%;
+                height: auto;
+                margin: auto;
+            }         
+        }
+        @media screen and (max-width:650px)
+        {
+            nav
+            {
+                width: 100%;
+                height: auto;
+                margin: auto;
+            }
+            .inner
+            {
+                width: 100%;
+                height: auto;
+                margin: auto;
+            } 
+            .footer
+            {
+                width: 100%;
+                height: auto;
+                margin: auto;
+            }  
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html"  id="home">Home</a>
+        <a href="about.html" style="margin-right: 30px;" id="about" target="_blank">About</a>
+        <a href="services.html" style="margin-right: 30px;" id="service" target="_blank">Services</a>
+        <a href="contact.html" id="contact" target="_blank">Contact</a>
+
+        <button style="margin-right: 20px;">
+            <a href="signin.html" target="_blank">SIGN IN</a>
+        </button>
+
+        <button style="margin-right: 10px;">
+            <a href="login.html" target="_blank">LOGIN</a>
+        </button>
+    </nav>
+
+    <div class="outer">
+        <p style="color: brown; position: absolute; margin-left: 270px; margin-top: 120px; font-size: 50px; font-family: Georgia, 'Times New Roman', Times, serif;">WELCOME TO PETIT MIRADOR</p>
+        <p style="color: brown; position: absolute; margin-left: 550px; margin-top: 185px; font-size: 20px;">HOTEL & BOUTIQUE</p>
+        <img src="hotel.jpg" alt="hotel" style="width: 100%; height: 500px; margin-top: 10px; border-radius: 8px;">
+        
+        <div class="inner" style="position: relative; width: 640px; height: 45px; background-color: white; margin-top: -90px; margin-left: 320px; opacity: 0.6; padding: 5px; border-radius: 5px;" >
+            <span style="color: blue; font-weight: bold;">Arrival: </span><input type="date" required style="margin-right: 10px;">
+            <span style="color: blue; font-weight: bold;">Departure: </span><input type="date" required style="margin-right: 10px;">
+            <select name="" id="" style="margin-right: 10px;" required>
+                <option value="select">Select</option>
+                <option value="">1 Guest</option>
+                <option value="">2 Guest</option>
+                <option value="">3 Guest</option>
+                <option value="">4 Guest</option>
+                <option value="">5 Guest</option>
+                <option value="">6 Guest</option>
+                <option value="">7 Guest</option>
+            </select>
+            <a href="rooms.html" target="_blank"><input type="button" value="BOOK NOW" style="width: 150px; background-color: green; color: white; font-size: 15px;"></a>
+        </div>
+    </div>
+
+    <div>
+        <p style="margin-top: 50px;font-size: 25px; margin-left: 50px; margin-right: 4px;color: brown; font-family: Dancing Script, cursive;"><i>Discover comfort, elegance, and world-class hospitality at Petit Mirador. Nestled in the heart of Country, our hotel offers an unforgettable experience for business and leisure travelers alike.</i></p>
+        <p style="font-size: 25px; margin-left: 50px; color: brown; font-family: Dancing Script, cursive; font-weight: bold;">Why Choose Us?</p>
+        <ul style="margin-top: -9px;">
+            <li style="font-size: 25px; margin-left: 90px; color: brown; font-family: Dancing Script, cursive;"><span>Luxurious Accommodations: </span>Relax in our well-appointed rooms and suites, designed for maximum comfort and style.</li>
+            <li style="font-size: 25px; margin-left: 90px; color: brown; font-family: Dancing Script, cursive;"><span>Prime Location: </span>Conveniently situated near top attractions, shopping districts, and business centers.</li>
+            <li style="font-size: 25px; margin-left: 90px; color: brown; font-family: Dancing Script, cursive;"><span>Exceptional Dining: </span>Savor delectable cuisines at our on-site restaurants, crafted by expert chefs.</li>
+            <li style="font-size: 25px; margin-left: 90px; color: brown; font-family: Dancing Script, cursive;"><span>World-Class Amenities: </span>Enjoy our spa, fitness center, swimming pool, and concierge services.</li>
+            <li style="font-size: 25px; margin-left: 90px; color: brown; font-family: Dancing Script, cursive;"><span>Personalized Services: </spans>Our dedicated staff ensures a seamless and memorable stay.</li>
+        </ul>
+        <p style="font-size: 25px; margin-left: 50px; color: brown; font-family: Dancing Script, cursive;">Book Your Stay Today! Experience unparalleled hospitality and comfort at Petit Mirador. Whether you're here for a relaxing vacation, a romantic getaway, or a business trip, we promise to make your stay extraordinary.</p>
+        <p style="font-size: 25px; margin-left: 50px; color: brown; font-family: Dancing Script, cursive;">Reserve your room now and create unforgettable memories with us!</p>
+    </div>
+
+    <div class="footer">
+        <div class="col-1" style="float: left; margin-left: 70px;">
+            <h2>Phone Support</h2>
+            <p style="margin-top: -15px;">24 HOURS A DAY</p>
+            <br>
+            <h2>+123 456 7890</h2>
+        </div>
+
+        <div class="col-2" style="float: left; margin-left: 220px;">
+            <h2>Follow Us</h2>
+            <p style="margin-top: -15px;">SOCIAL MEDIA CHANNELS</p>
+            <br>
+            <br>
+            <i class="fa-brands fa-facebook"><span style="margin-right: 20px;"></span></i><i class="fa-brands fa-twitter"><span style="margin-right: 20px;"></span></i><i class="fa-brands fa-youtube"><span style="margin-right: 20px;"></span></i><i class="fa-brands fa-square-instagram"></i>
+        </div>
+
+        <div class="col-3" style="float: left; margin-left: 170px;">
+            <h2>Our Newsletter</h2>
+            <p style="margin-top: -15px;">SIGN UP FOR SPECIAL OFFERS</p>
+            <br>
+            <input type="email" placeholder="E-mail" style="background-color: black; color: white; height: 35px;width: 180px;">
+            <input type="button" value="SUBSCRIBE" style="background-color: burlywood; height: 42px;width: 180px; text-align: center; margin-left: -7px; color: white; font-weight: bold;">
+        </div>
+    </div>
+    
+</body>
+</html>

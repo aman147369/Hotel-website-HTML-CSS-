@@ -1,0 +1,133 @@
+body
+{
+    background-color: lightblue;
+}
+legend
+{
+    background-color: black;
+    color: white;
+    font-size: 30px;
+    border-radius: 5px;
+}
+form
+{
+    margin-top: 50px;
+    margin-left: 360px;
+}
+nav {
+    border: 1px solid red;
+    padding: 5px;
+    background-color: lightgrey;
+    border-radius: 9px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.5);
+    position: sticky;
+    top: 5px;
+}
+
+a {
+    font-size: 30px;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: black;
+
+}
+
+#home {
+    margin-left: 35px;
+    font-size: 35px;
+    font-weight: bold;
+    margin-right: 30px;
+    transition: 2s;
+}
+
+#home:hover {
+    color: lightseagreen;
+    font-size: 37px;
+}
+
+#about {
+    transition: 2s;
+}
+
+#about:hover {
+    font-size: 34px;
+    color: lightseagreen;
+}
+
+#service {
+    transition: 2s;
+}
+
+#service:hover {
+    font-size: 34px;
+    color: lightseagreen;
+}
+
+#contact {
+    transition: 2s;
+}
+
+#contact:hover {
+    font-size: 34px;
+    color: lightseagreen;
+}
+
+button {
+    background-color: burlywood;
+    border-radius: 10px;
+    border: 1px solid white;
+    padding: 5px;
+    float: right;
+    margin-top: 5px;
+    transition: 2s;
+}
+
+button a {
+    transition: 2s;
+}
+
+button a:hover {
+    color: lightblue;
+}
+
+button:hover {
+    color: lightblue;
+    transform: scale(1.1);
+}
+
+button a {
+    color: white;
+    font-size: 20px;
+}
+.service
+{
+    width: 100%;
+    height: auto;
+    border: 2px solid brown;
+    background-color: bisque;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-family: "Dancing Script", cursive;
+}
+.container
+{
+    width: 100%;
+    height: auto;
+    border: 2px solid brown;
+    background-color: bisque;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-family: "Dancing Script", cursive;
+}
+.footer
+{
+    width: auto;
+    height: 180px;
+    background-color: gray;
+    bottom: 0px;
+    position: relative;
+    color: white;
+    font-family: sans-serif;
+    border-radius: 5px;
+    margin-top: 40px;
+}
